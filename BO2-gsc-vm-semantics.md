@@ -6,18 +6,18 @@ _Mirror of [`games/t6-bo2/notes/script/gsc_vm_semantics.md`](https://github.com/
 <!-- toc -->
 ## Contents
 
-- [T6 format facts the decoder relies on](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#t6-format-facts-the-decoder-relies-on)
-- [VM model](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#vm-model)
-  - [Verified](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#verified)
-  - [Assumed](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#assumed)
-- [A thread call's value, and runtime errors (read from t6zm.exe)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#a-thread-calls-value-and-runtime-errors-read-from-t6zmexe)
-- [Notify and the time lists [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#notify-and-the-time-lists-v)
-- [The script RNG [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#the-script-rng-v)
-- [The error groups](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#the-error-groups)
-- [getaiarray [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#getaiarray-v)
-- [Earthquakes [V: GScr_Earthquake, CG_StartShakeCamera, CG_UpdateCameraShake, CG_ShakeCamera]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#earthquakes-v-gscr_earthquake-cg_startshakecamera-cg_updatecamerashake-cg_shakecamera)
-- [Bool casts [V: VM_Execute, Scr_CastBool_NonInteger]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#bool-casts-v-vm_execute-scr_castbool_noninteger)
-- [Script model anims [V: GScr_UseAnimTree, GScr_SetAnimInternal, GScr_ClearAnim]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#script-model-anims-v-gscr_useanimtree-gscr_setaniminternal-gscr_clearanim)
+- [T6 format facts the decoder relies on](#t6-format-facts-the-decoder-relies-on)
+- [VM model](#vm-model)
+  - [Verified](#verified)
+  - [Assumed](#assumed)
+- [A thread call's value, and runtime errors (read from t6zm.exe)](#a-thread-calls-value-and-runtime-errors-read-from-t6zmexe)
+- [Notify and the time lists [V]](#notify-and-the-time-lists-v)
+- [The script RNG [V]](#the-script-rng-v)
+- [The error groups](#the-error-groups)
+- [getaiarray [V]](#getaiarray-v)
+- [Earthquakes [V: GScr_Earthquake, CG_StartShakeCamera, CG_UpdateCameraShake, CG_ShakeCamera]](#earthquakes-v-gscr_earthquake-cg_startshakecamera-cg_updatecamerashake-cg_shakecamera)
+- [Bool casts [V: VM_Execute, Scr_CastBool_NonInteger]](#bool-casts-v-vm_execute-scr_castbool_noninteger)
+- [Script model anims [V: GScr_UseAnimTree, GScr_SetAnimInternal, GScr_ClearAnim]](#script-model-anims-v-gscr_useanimtree-gscr_setaniminternal-gscr_clearanim)
 <!-- /toc -->
 
 Distilled from E115's scripting notes, as of 2026-11-01. It covers the T6 bytecode format facts, the VM rules we

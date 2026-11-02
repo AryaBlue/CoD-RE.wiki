@@ -6,21 +6,21 @@ _Mirror of [`shared/notes/mp/rules.md`](https://github.com/AryaBlue/CoD-RE/blob/
 <!-- toc -->
 ## Contents
 
-- [1. TDM and FFA defaults](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#1-tdm-and-ffa-defaults)
-  - [T6 gametype settings [V]](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#t6-gametype-settings-v)
-- [2. Spawn selection](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#2-spawn-selection)
-- [3. Killstreaks: the 3 defaults](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#3-killstreaks-the-3-defaults)
-- [4. Damage model](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#4-damage-model)
-  - [Range falloff](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#range-falloff)
-  - [Hit-location multipliers](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#hit-location-multipliers)
-  - [The headshot rule](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#the-headshot-rule)
-  - [Perk scaling, after the engine](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#perk-scaling-after-the-engine)
-  - [Other modifiers](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#other-modifiers)
-- [5. Bot hooks](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#5-bot-hooks)
-- [6. Create-a-Class: attachments and perk slots](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#6-create-a-class-attachments-and-perk-slots)
-  - [Attachments](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#attachments)
-  - [Perk slots](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#perk-slots)
-- [Open](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#open)
+- [1. TDM and FFA defaults](#1-tdm-and-ffa-defaults)
+  - [T6 gametype settings [V]](#t6-gametype-settings-v)
+- [2. Spawn selection](#2-spawn-selection)
+- [3. Killstreaks: the 3 defaults](#3-killstreaks-the-3-defaults)
+- [4. Damage model](#4-damage-model)
+  - [Range falloff](#range-falloff)
+  - [Hit-location multipliers](#hit-location-multipliers)
+  - [The headshot rule](#the-headshot-rule)
+  - [Perk scaling, after the engine](#perk-scaling-after-the-engine)
+  - [Other modifiers](#other-modifiers)
+- [5. Bot hooks](#5-bot-hooks)
+- [6. Create-a-Class: attachments and perk slots](#6-create-a-class-attachments-and-perk-slots)
+  - [Attachments](#attachments)
+  - [Perk slots](#perk-slots)
+- [Open](#open)
 <!-- /toc -->
 
 One page per topic, with all three games side by side.

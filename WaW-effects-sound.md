@@ -6,19 +6,19 @@ _Mirror of [`games/t4-waw/notes/engine/effects_sound.md`](https://github.com/Ary
 <!-- toc -->
 ## Contents
 
-- [1. Weapon effects](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#1-weapon-effects)
-  - [Fields per weapon [V] (raw weapon files)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#fields-per-weapon-v-raw-weapon-files)
-  - [Tracers [V] (dvars in `t4sp.exe` `0x660540-0x660662`)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#tracers-v-dvars-in-t4spexe-0x660540-0x660662)
-  - [Impacts: the `impactfx` table [V structure; I mapping]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#impacts-the-impactfx-table-v-structure-i-mapping)
-  - [Blood and gibs on zombies [V] (scripts)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#blood-and-gibs-on-zombies-v-scripts)
-- [2. Weapon sounds](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#2-weapon-sounds)
-  - [Fields [V] (raw weapon files; `_plr` = the first-person version, the plain alias = what others hear)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#fields-v-raw-weapon-files-_plr--the-first-person-version-the-plain-alias--what-others-hear)
-  - [Viewmodel notetrack sounds [V] (XAnim notify lists from the inflated zones; times in seconds)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#viewmodel-notetrack-sounds-v-xanim-notify-lists-from-the-inflated-zones-times-in-seconds)
-- [3. The FX asset format, for an FX player [V] (OAT `T4_Assets.h:3990-4160`)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#3-the-fx-asset-format-for-an-fx-player-v-oat-t4_assetsh3990-4160)
-  - [How the sprites are evaluated and drawn [V] (`t4sp.exe`)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#how-the-sprites-are-evaluated-and-drawn-v-t4spexe)
-- [4. Zombie, board, window and round sounds](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#4-zombie-board-window-and-round-sounds)
-- [5. Music and ambience [V] (`clientscripts/nazi_zombie_prototype_amb.csc:1-45`, `clientscripts/_music.csc`)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#5-music-and-ambience-v-clientscriptsnazi_zombie_prototype_ambcsc1-45-clientscripts_musiccsc)
-- [Open](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/engine/#open)
+- [1. Weapon effects](#1-weapon-effects)
+  - [Fields per weapon [V] (raw weapon files)](#fields-per-weapon-v-raw-weapon-files)
+  - [Tracers [V] (dvars in `t4sp.exe` `0x660540-0x660662`)](#tracers-v-dvars-in-t4spexe-0x660540-0x660662)
+  - [Impacts: the `impactfx` table [V structure; I mapping]](#impacts-the-impactfx-table-v-structure-i-mapping)
+  - [Blood and gibs on zombies [V] (scripts)](#blood-and-gibs-on-zombies-v-scripts)
+- [2. Weapon sounds](#2-weapon-sounds)
+  - [Fields [V] (raw weapon files; `_plr` = the first-person version, the plain alias = what others hear)](#fields-v-raw-weapon-files-_plr--the-first-person-version-the-plain-alias--what-others-hear)
+  - [Viewmodel notetrack sounds [V] (XAnim notify lists from the inflated zones; times in seconds)](#viewmodel-notetrack-sounds-v-xanim-notify-lists-from-the-inflated-zones-times-in-seconds)
+- [3. The FX asset format, for an FX player [V] (OAT `T4_Assets.h:3990-4160`)](#3-the-fx-asset-format-for-an-fx-player-v-oat-t4_assetsh3990-4160)
+  - [How the sprites are evaluated and drawn [V] (`t4sp.exe`)](#how-the-sprites-are-evaluated-and-drawn-v-t4spexe)
+- [4. Zombie, board, window and round sounds](#4-zombie-board-window-and-round-sounds)
+- [5. Music and ambience [V] (`clientscripts/nazi_zombie_prototype_amb.csc:1-45`, `clientscripts/_music.csc`)](#5-music-and-ambience-v-clientscriptsnazi_zombie_prototype_ambcsc1-45-clientscripts_musiccsc)
+- [Open](#open)
 <!-- /toc -->
 
 The FX and sound side of Nacht's shoot-and-kill loop. This doc covers what isn't already elsewhere:

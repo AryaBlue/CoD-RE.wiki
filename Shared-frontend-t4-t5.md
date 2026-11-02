@@ -6,20 +6,20 @@ _Mirror of [`shared/notes/mp/frontend_t4_t5.md`](https://github.com/AryaBlue/CoD
 <!-- toc -->
 ## Contents
 
-- [1. World at War](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#1-world-at-war)
-  - [Slots [V] (`_class.gsc:470-646`, `classtable.csv`)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#slots-v-_classgsc470-646-classtablecsv)
-  - [Weapons [V] (`statstable.csv` rows 0-109, unlocks from `ranktable.csv` columns 8-9)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#weapons-v-statstablecsv-rows-0-109-unlocks-from-ranktablecsv-columns-8-9)
-  - [Perks [V] (`statstable.csv` rows 150-189)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#perks-v-statstablecsv-rows-150-189)
-  - [Default classes [V] (`classtable.csv`, loaded at `_class.gsc:131-135`)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#default-classes-v-classtablecsv-loaded-at-_classgsc131-135)
-- [2. Black Ops](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#2-black-ops)
-  - [Slots [V] (`classbonustable.csv` header, `_class.gsc:209-300`)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#slots-v-classbonustablecsv-header-_classgsc209-300)
-  - [Weapons and equipment [V] (`statstable.csv`)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#weapons-and-equipment-v-statstablecsv)
-  - [Perks [V]](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#perks-v)
-  - [Killstreaks [V] (`statstable.csv` column 5 = kills)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#killstreaks-v-statstablecsv-column-5--kills)
-  - [Feature unlocks [V] (`statstable.csv` rows 216-244)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#feature-unlocks-v-statstablecsv-rows-216-244)
-  - [Default classes [V] (`statstable.csv` class tags, read by the engine `GetDefaultClassSlot`, `_class.gsc:105-109`)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#default-classes-v-statstablecsv-class-tags-read-by-the-engine-getdefaultclassslot-_classgsc105-109)
-- [3. BO1 emblem editor](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#3-bo1-emblem-editor)
-- [Open items](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/mp/#open-items)
+- [1. World at War](#1-world-at-war)
+  - [Slots [V] (`_class.gsc:470-646`, `classtable.csv`)](#slots-v-_classgsc470-646-classtablecsv)
+  - [Weapons [V] (`statstable.csv` rows 0-109, unlocks from `ranktable.csv` columns 8-9)](#weapons-v-statstablecsv-rows-0-109-unlocks-from-ranktablecsv-columns-8-9)
+  - [Perks [V] (`statstable.csv` rows 150-189)](#perks-v-statstablecsv-rows-150-189)
+  - [Default classes [V] (`classtable.csv`, loaded at `_class.gsc:131-135`)](#default-classes-v-classtablecsv-loaded-at-_classgsc131-135)
+- [2. Black Ops](#2-black-ops)
+  - [Slots [V] (`classbonustable.csv` header, `_class.gsc:209-300`)](#slots-v-classbonustablecsv-header-_classgsc209-300)
+  - [Weapons and equipment [V] (`statstable.csv`)](#weapons-and-equipment-v-statstablecsv)
+  - [Perks [V]](#perks-v)
+  - [Killstreaks [V] (`statstable.csv` column 5 = kills)](#killstreaks-v-statstablecsv-column-5--kills)
+  - [Feature unlocks [V] (`statstable.csv` rows 216-244)](#feature-unlocks-v-statstablecsv-rows-216-244)
+  - [Default classes [V] (`statstable.csv` class tags, read by the engine `GetDefaultClassSlot`, `_class.gsc:105-109`)](#default-classes-v-statstablecsv-class-tags-read-by-the-engine-getdefaultclassslot-_classgsc105-109)
+- [3. BO1 emblem editor](#3-bo1-emblem-editor)
+- [Open items](#open-items)
 <!-- /toc -->
 
 This covers the data a Play / Weapons / Operator / Barracks front end needs: create-a-class slot rules, perk tiers,

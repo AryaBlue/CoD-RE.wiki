@@ -6,20 +6,20 @@ _Mirror of [`games/t6-bo2/notes/engine/vehicles.md`](https://github.com/AryaBlue
 <!-- toc -->
 ## Contents
 
-- [Conventions](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#conventions)
-- [Short answer](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#short-answer)
-- [1. The entity and its spawn](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#1-the-entity-and-its-spawn)
-- [2. Vehicle nodes and path following](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#2-vehicle-nodes-and-path-following)
-- [3. How players ride it](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#3-how-players-ride-it)
-- [4. Collision and the linked parts](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#4-collision-and-the-linked-parts)
-- [For E115 (slice 20)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#for-e115-slice-20)
-- [Follow-up: the open items closed (2026-10-27)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#follow-up-the-open-items-closed-2026-10-27)
-  - [1. A node's `script_notify`: nobody sends it [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#1-a-nodes-script_notify-nobody-sends-it-v)
-  - [2. Node speed and lookahead [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#2-node-speed-and-lookahead-v)
-  - [3. Moving-platform carry and view rotation [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#3-moving-platform-carry-and-view-rotation-v)
-  - [4. `info_vehicle_node_rotate` [V: flag and weights; I: meaning]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#4-info_vehicle_node_rotate-v-flag-and-weights-i-meaning)
-  - [5. The `zombie_bus` vehicle def [V: OAT dump of `zm_transit.ff`, vehicles only]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#5-the-zombie_bus-vehicle-def-v-oat-dump-of-zm_transitff-vehicles-only)
-- [Open](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/engine/#open)
+- [Conventions](#conventions)
+- [Short answer](#short-answer)
+- [1. The entity and its spawn](#1-the-entity-and-its-spawn)
+- [2. Vehicle nodes and path following](#2-vehicle-nodes-and-path-following)
+- [3. How players ride it](#3-how-players-ride-it)
+- [4. Collision and the linked parts](#4-collision-and-the-linked-parts)
+- [For E115 (slice 20)](#for-e115-slice-20)
+- [Follow-up: the open items closed (2026-10-27)](#follow-up-the-open-items-closed-2026-10-27)
+  - [1. A node's `script_notify`: nobody sends it [V]](#1-a-nodes-script_notify-nobody-sends-it-v)
+  - [2. Node speed and lookahead [V]](#2-node-speed-and-lookahead-v)
+  - [3. Moving-platform carry and view rotation [V]](#3-moving-platform-carry-and-view-rotation-v)
+  - [4. `info_vehicle_node_rotate` [V: flag and weights; I: meaning]](#4-info_vehicle_node_rotate-v-flag-and-weights-i-meaning)
+  - [5. The `zombie_bus` vehicle def [V: OAT dump of `zm_transit.ff`, vehicles only]](#5-the-zombie_bus-vehicle-def-v-oat-dump-of-zm_transitff-vehicles-only)
+- [Open](#open)
 <!-- /toc -->
 
 The engine side of the TranZit bus, for script slice 20:

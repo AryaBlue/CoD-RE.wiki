@@ -6,14 +6,14 @@ _Mirror of [`shared/notes/assets/animation.md`](https://github.com/AryaBlue/CoD-
 <!-- toc -->
 ## Contents
 
-- [Conventions](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#conventions)
-- [1. Skeleton (XModel)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#1-skeleton-xmodel)
-- [2. XAnimParts layout](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#2-xanimparts-layout)
-- [3. Decoding](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#3-decoding)
-- [4. Asset types and additive anims](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#4-asset-types-and-additive-anims)
-- [5. Binding anims to models](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#5-binding-anims-to-models)
-- [6. zonedump usage](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#6-zonedump-usage)
-- [7. Open questions](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/assets/#7-open-questions)
+- [Conventions](#conventions)
+- [1. Skeleton (XModel)](#1-skeleton-xmodel)
+- [2. XAnimParts layout](#2-xanimparts-layout)
+- [3. Decoding](#3-decoding)
+- [4. Asset types and additive anims](#4-asset-types-and-additive-anims)
+- [5. Binding anims to models](#5-binding-anims-to-models)
+- [6. zonedump usage](#6-zonedump-usage)
+- [7. Open questions](#7-open-questions)
 <!-- /toc -->
 
 How WaW (T4), BO1 (T5) and BO2 (T6) store skeletons and animations, and how `e115_zonedump` turns them into standard

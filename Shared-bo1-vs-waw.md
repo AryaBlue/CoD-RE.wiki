@@ -6,20 +6,20 @@ _Mirror of [`shared/notes/zombies/bo1_vs_waw.md`](https://github.com/AryaBlue/Co
 <!-- toc -->
 ## Contents
 
-- [BO1 vs WaW `_zombiemode`: what a per-game profile must cover](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#bo1-vs-waw-_zombiemode-what-a-per-game-profile-must-cover)
-  - [1. Rounds: counts, health, speed, timing](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#1-rounds-counts-health-speed-timing)
-  - [2. Spawners, zone manager, risers](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#2-spawners-zone-manager-risers)
-  - [3. Windows / barricades](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#3-windows--barricades)
-  - [4. Doors and debris](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#4-doors-and-debris)
-  - [5. Wall buys](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#5-wall-buys)
-  - [6. Mystery box](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#6-mystery-box)
-  - [7. Perks](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#7-perks)
-  - [8. Points](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#8-points)
-  - [9. Last stand](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#9-last-stand)
-  - [10. Power-ups](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#10-power-ups)
-  - [11. Dogs](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#11-dogs)
-  - [12. Other core changes](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#12-other-core-changes)
-  - [Couldn't verify](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#couldnt-verify)
+- [BO1 vs WaW `_zombiemode`: what a per-game profile must cover](#bo1-vs-waw-_zombiemode-what-a-per-game-profile-must-cover)
+  - [1. Rounds: counts, health, speed, timing](#1-rounds-counts-health-speed-timing)
+  - [2. Spawners, zone manager, risers](#2-spawners-zone-manager-risers)
+  - [3. Windows / barricades](#3-windows--barricades)
+  - [4. Doors and debris](#4-doors-and-debris)
+  - [5. Wall buys](#5-wall-buys)
+  - [6. Mystery box](#6-mystery-box)
+  - [7. Perks](#7-perks)
+  - [8. Points](#8-points)
+  - [9. Last stand](#9-last-stand)
+  - [10. Power-ups](#10-power-ups)
+  - [11. Dogs](#11-dogs)
+  - [12. Other core changes](#12-other-core-changes)
+  - [Couldn't verify](#couldnt-verify)
 <!-- /toc -->
 
 What BO1's `_zombiemode` changes against WaW's (Der Riese's framework is the baseline), for the per-game profile.

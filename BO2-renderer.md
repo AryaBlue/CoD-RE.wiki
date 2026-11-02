@@ -6,13 +6,13 @@ _Mirror of [`games/t6-bo2/notes/render/renderer.md`](https://github.com/AryaBlue
 <!-- toc -->
 ## Contents
 
-- [How sure the t6zm addresses are](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#how-sure-the-t6zm-addresses-are)
-- [Key t6zm addresses (matched)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#key-t6zm-addresses-matched)
-- [How a frame flows (from the names, call graph and structs)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#how-a-frame-flows-from-the-names-call-graph-and-structs)
-  - [GfxRenderCommand (command ids)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#gfxrendercommand-command-ids)
-  - [GfxDrawSurf sort key (64 bits, low bit first)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#gfxdrawsurf-sort-key-64-bits-low-bit-first)
-  - [Structs (server PDB; check sizes before trusting them on t6zm)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#structs-server-pdb-check-sizes-before-trusting-them-on-t6zm)
-- [Next steps](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#next-steps)
+- [How sure the t6zm addresses are](#how-sure-the-t6zm-addresses-are)
+- [Key t6zm addresses (matched)](#key-t6zm-addresses-matched)
+- [How a frame flows (from the names, call graph and structs)](#how-a-frame-flows-from-the-names-call-graph-and-structs)
+  - [GfxRenderCommand (command ids)](#gfxrendercommand-command-ids)
+  - [GfxDrawSurf sort key (64 bits, low bit first)](#gfxdrawsurf-sort-key-64-bits-low-bit-first)
+  - [Structs (server PDB; check sizes before trusting them on t6zm)](#structs-server-pdb-check-sizes-before-trusting-them-on-t6zm)
+- [Next steps](#next-steps)
 <!-- /toc -->
 
 Time-boxed pass on 2026-10-20 (25 minutes). Sources:

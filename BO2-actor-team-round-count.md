@@ -26,7 +26,7 @@ This note is the engine side. Researched 2026-10-27.
 1. **Script `self.team`** on an actor is not the AI's team. No server entity or actor field named `team` exists in this build, so the assignment `zm_init` makes is only a script variable [V/I, see below].
 2. **The engine AI team** is the sentient's team (`sentient+4`).
    - The script names it **`aiteam`**: actor field entry at `0xba8344`, setter `0x828780`, getter `0x828690` [V].
-   - The spawner's `setspawnerteam` (`0x61d000`) stores a team at spawner ent `+0x22c` [V]. **The engine doesn't copy that to the spawned actor** (see [Spawner team](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/zombies/#spawner-team-and-the-aitype-spawner-function)). A new sentient starts on team 9 = spectator, and script sets `aiteam` [V].
+   - The spawner's `setspawnerteam` (`0x61d000`) stores a team at spawner ent `+0x22c` [V]. **The engine doesn't copy that to the spawned actor** (see [Spawner team](#spawner-team-and-the-aitype-spawner-function)). A new sentient starts on team 9 = spectator, and script sets `aiteam` [V].
 3. **`getaispeciesarray(team, species)`** (`0x61b900`), which `get_round_enemy_array` / `get_current_zombie_count` / `round_wait` use, walks the actor slots by **sentient team only** [V].
 4. **Origins' giant robot aitypes** (`aitype/zm_tomb_giant_robot_0..2`):
    - `spawner()` calls `setspawnerteam("neutral")`, and `main()` sets script `team` "neutral".
@@ -119,6 +119,6 @@ So `"all"` (0x1fe) covers teams 1..8 and leaves out both neutral (0) and spectat
 
 ## Open
 
-1. ~~Spawner team copy~~: none found. See [above](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/zombies/#spawner-team-and-the-aitype-spawner-function).
+1. ~~Spawner team copy~~: none found. See [above](#spawner-team-and-the-aitype-spawner-function).
 2. Which species does `0x4cc3a0` exclude from `getaiarray`?
 3. What exactly is `actor+0x1bc8` (live / think-enabled)?

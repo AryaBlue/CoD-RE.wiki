@@ -6,17 +6,17 @@ _Mirror of [`games/t4-waw/notes/zombies/nacht_weapons_economy.md`](https://githu
 <!-- toc -->
 ## Contents
 
-- [0. weapons.json cross-check [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#0-weaponsjson-cross-check-v)
-- [1. Weapon handling](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#1-weapon-handling)
-  - [Damage model](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#damage-model)
-  - [The Nacht weapon set [V] (raw weapon files)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#the-nacht-weapon-set-v-raw-weapon-files)
-- [2. Mystery box [V] (`_zombiemode_weapons.gsc`)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#2-mystery-box-v-_zombiemode_weaponsgsc)
-- [3. Wall buys and ammo [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#3-wall-buys-and-ammo-v)
-- [4. Zombie damage to the player and feedback](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#4-zombie-damage-to-the-player-and-feedback)
-  - [Zombie hit: 60 per swing [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#zombie-hit-60-per-swing-v)
-  - [Red overlay [V] (`_gameskill.gsc`)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#red-overlay-v-_gameskillgsc)
-- [5. Grenades [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#5-grenades-v)
-- [6. Game over and last stand (solo) [V]](https://github.com/AryaBlue/CoD-RE/blob/main/games/t4-waw/notes/zombies/#6-game-over-and-last-stand-solo-v)
+- [0. weapons.json cross-check [V]](#0-weaponsjson-cross-check-v)
+- [1. Weapon handling](#1-weapon-handling)
+  - [Damage model](#damage-model)
+  - [The Nacht weapon set [V] (raw weapon files)](#the-nacht-weapon-set-v-raw-weapon-files)
+- [2. Mystery box [V] (`_zombiemode_weapons.gsc`)](#2-mystery-box-v-_zombiemode_weaponsgsc)
+- [3. Wall buys and ammo [V]](#3-wall-buys-and-ammo-v)
+- [4. Zombie damage to the player and feedback](#4-zombie-damage-to-the-player-and-feedback)
+  - [Zombie hit: 60 per swing [V]](#zombie-hit-60-per-swing-v)
+  - [Red overlay [V] (`_gameskill.gsc`)](#red-overlay-v-_gameskillgsc)
+- [5. Grenades [V]](#5-grenades-v)
+- [6. Game over and last stand (solo) [V]](#6-game-over-and-last-stand-solo-v)
 <!-- /toc -->
 
 The player-facing gameplay gaps for M2's solo Nacht loop. This builds on `zombies_t4_nacht.md` (rules, prices) and

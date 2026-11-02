@@ -6,19 +6,19 @@ _Mirror of [`games/t6-bo2/notes/mp/spread_kick.md`](https://github.com/AryaBlue/
 <!-- toc -->
 ## Contents
 
-- [1. Where the fields live](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#1-where-the-fields-live)
-- [2. Dvars](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#2-dvars)
-- [3. Random numbers](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#3-random-numbers)
-- [4. Aim spread scale update (every pmove)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#4-aim-spread-scale-update-every-pmove)
-- [5. Fire add (per shot)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#5-fire-add-per-shot)
-- [6. Min/max spread for a weapon](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#6-minmax-spread-for-a-weapon)
-- [7. Spread used by a shot, and the shot direction](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#7-spread-used-by-a-shot-and-the-shot-direction)
-- [8. Crosshair](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#8-crosshair)
-- [9. View kick: per shot](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#9-view-kick-per-shot)
-- [10. View kick: decay and recentre](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#10-view-kick-decay-and-recentre)
-- [11. Gun (weapon-model) kick](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#11-gun-weapon-model-kick)
-- [12. Against the current Reforged code](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#12-against-the-current-reforged-code)
-- [Open](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/mp/#open)
+- [1. Where the fields live](#1-where-the-fields-live)
+- [2. Dvars](#2-dvars)
+- [3. Random numbers](#3-random-numbers)
+- [4. Aim spread scale update (every pmove)](#4-aim-spread-scale-update-every-pmove)
+- [5. Fire add (per shot)](#5-fire-add-per-shot)
+- [6. Min/max spread for a weapon](#6-minmax-spread-for-a-weapon)
+- [7. Spread used by a shot, and the shot direction](#7-spread-used-by-a-shot-and-the-shot-direction)
+- [8. Crosshair](#8-crosshair)
+- [9. View kick: per shot](#9-view-kick-per-shot)
+- [10. View kick: decay and recentre](#10-view-kick-decay-and-recentre)
+- [11. Gun (weapon-model) kick](#11-gun-weapon-model-kick)
+- [12. Against the current Reforged code](#12-against-the-current-reforged-code)
+- [Open](#open)
 <!-- /toc -->
 
 Static RE of the Steam `t6mp.exe` (x86, image base 0x400000). The exe is SteamStub 3.1 wrapped (`.text` AES-encrypted,

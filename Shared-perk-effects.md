@@ -6,21 +6,21 @@ _Mirror of [`shared/notes/zombies/perk_effects.md`](https://github.com/AryaBlue/
 <!-- toc -->
 ## Contents
 
-- [Conventions](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#conventions)
-- [How perks are held (both games)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#how-perks-are-held-both-games)
-- [Costs](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#costs)
-- [Stamin-Up](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#stamin-up)
-- [Deadshot Daiquiri](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#deadshot-daiquiri)
-- [Mule Kick](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#mule-kick)
-- [PhD Flopper](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#phd-flopper)
-- [Tombstone Soda (T6)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#tombstone-soda-t6)
-- [Who's Who (T6)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#whos-who-t6)
-- [Electric Cherry (T6)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#electric-cherry-t6)
-- [Vulture Aid (T6)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#vulture-aid-t6)
-- [T6 engine](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#t6-engine)
-- [Dive to prone (both games)](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#dive-to-prone-both-games)
-- [Spec for the profile](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#spec-for-the-profile)
-- [Open](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#open)
+- [Conventions](#conventions)
+- [How perks are held (both games)](#how-perks-are-held-both-games)
+- [Costs](#costs)
+- [Stamin-Up](#stamin-up)
+- [Deadshot Daiquiri](#deadshot-daiquiri)
+- [Mule Kick](#mule-kick)
+- [PhD Flopper](#phd-flopper)
+- [Tombstone Soda (T6)](#tombstone-soda-t6)
+- [Who's Who (T6)](#whos-who-t6)
+- [Electric Cherry (T6)](#electric-cherry-t6)
+- [Vulture Aid (T6)](#vulture-aid-t6)
+- [T6 engine](#t6-engine)
+- [Dive to prone (both games)](#dive-to-prone-both-games)
+- [Spec for the profile](#spec-for-the-profile)
+- [Open](#open)
 <!-- /toc -->
 
 What each perk that is `dataOnly` today actually does, split into script (GSC) and engine (exe), with the values, so
@@ -81,7 +81,7 @@ the profile can carry them per game and the zm code can run them with no per-map
 
   - SetPerk ORs `3 << 2i` (`0x7d9082`); HasPerk tests the same mask (`0x7d9138`) [V].
   - Most zm perk code is also gated on dvar `zombiemode` [V].
-- **T6:** see [T6 engine](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#t6-engine). The specialty names the T6 GSC uses [V]:
+- **T6:** see [T6 engine](#t6-engine). The specialty names the T6 GSC uses [V]:
 
   | perk | specialty |
   |---|---|
@@ -130,7 +130,7 @@ T6: `perks:1692-1730`; a perk with no case falls back to `zombie_perk_cost` 2000
 
 **T6**
 - **Script:** setperk plus clientfield `perk_marathon`; no dvars [V].
-- **Engine:** same as T5: sprint ×2 (4 s becomes 8 s) and the 1.1 sprint speed floor (see [T6 engine](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#t6-engine)).
+- **Engine:** same as T5: sprint ×2 (4 s becomes 8 s) and the 1.1 sprint speed floor (see [T6 engine](#t6-engine)).
 
 ## Deadshot Daiquiri
 
@@ -158,7 +158,7 @@ T6: `perks:1692-1730`; a perk with no case falls back to `zombie_perk_cost` 2000
 - **Script:**
   - Clientfield toplayer `deadshot_perk` = 1 on give and 0 on loss (`perks:2004-2010`, registered `zm:1159`) [V].
   - The client side is not in the dump [U].
-- **Engine:** hip spread ×0.65, no hold breath, ADS kick ×0.25; no aim-assist change in the exe (see [T6 engine](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#t6-engine)).
+- **Engine:** hip spread ×0.65, no hold breath, ADS kick ×0.25; no aim-assist change in the exe (see [T6 engine](#t6-engine)).
 
 ## Mule Kick
 
@@ -197,7 +197,7 @@ T6: `perks:1692-1730`; a perk with no case falls back to `zombie_perk_cost` 2000
 - **Fall damage with the perk:** in `zombiemode`, any fall damage above 0 becomes **1**, dive or not (`0x75e352`). So PhD makes falls harmless while still firing the event.
 - **Low gravity:** with gravity below `bg_gravity` (Moon), fall damage is 0.
 
-**T6 engine:** fall damage with the perk becomes 1, and the dive heights are 65 / 200, as in T5 (see [T6 engine](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/zombies/#t6-engine)). `self.divetoprone` is set by the engine [I].
+**T6 engine:** fall damage with the perk becomes 1, and the dive heights are 65 / 200, as in T5 (see [T6 engine](#t6-engine)). `self.divetoprone` is set by the engine [I].
 
 ## Tombstone Soda (T6)
 

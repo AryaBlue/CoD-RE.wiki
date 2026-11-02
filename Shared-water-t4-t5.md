@@ -6,14 +6,14 @@ _Mirror of [`shared/notes/render/water_t4_t5.md`](https://github.com/AryaBlue/Co
 <!-- toc -->
 ## Contents
 
-- [Conventions](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#conventions)
-- [Techniques [V]](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#techniques-v)
-- [Inputs [V]](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#inputs-v)
-- [The maths, per pixel [V unless tagged]](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#the-maths-per-pixel-v-unless-tagged)
-- [Values seen [V]](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#values-seen-v)
-- [For the RTX worker](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#for-the-rtx-worker)
-- [T4 `wc_water_dynamic`: the docks / makin ocean](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#t4-wc_water_dynamic-the-docks--makin-ocean)
-- [Open](https://github.com/AryaBlue/CoD-RE/blob/main/shared/notes/render/#open)
+- [Conventions](#conventions)
+- [Techniques [V]](#techniques-v)
+- [Inputs [V]](#inputs-v)
+- [The maths, per pixel [V unless tagged]](#the-maths-per-pixel-v-unless-tagged)
+- [Values seen [V]](#values-seen-v)
+- [For the RTX worker](#for-the-rtx-worker)
+- [T4 `wc_water_dynamic`: the docks / makin ocean](#t4-wc_water_dynamic-the-docks--makin-ocean)
+- [Open](#open)
 <!-- /toc -->
 
 All 23 T4 maps and T5 `mp_radiation` (`wc/water_default`, `wc/water_mp_rad`) draw their water with the `wc_water`

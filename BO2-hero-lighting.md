@@ -15,7 +15,7 @@ from, and what hero lighting is. Researched 2026-10-27.
 - **Sources:**
   - Exe: the Steam `t6zm.exe` (32-bit), disassembled with capstone. Plutonium's exe matches it where checked.
   - Shaders: OAT Unlinker dumps of `zm_nuked.ff` and `common_zm.ff`, read through D3DDisassemble. Only names, slots and values are given here, no shader text.
-- **Correction to `docs/rtx/r4_specular.md`:** the model K term is not built from L1 RGB SH (see [K](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/render/#the-k-term-vertex-shader)).
+- **Correction to `docs/rtx/r4_specular.md`:** the model K term is not built from L1 RGB SH (see [K](#the-k-term-vertex-shader)).
 
 ## Summary for E115
 

@@ -6,18 +6,18 @@ _Mirror of [`games/t6-bo2/notes/script/vm_builtin_gaps.md`](https://github.com/A
 <!-- toc -->
 ## Contents
 
-- [actor/AI (42), AI side](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#actorai-42-ai-side)
-- [player (12), player side](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#player-12-player-side)
-- [weapon (4), player side](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#weapon-4-player-side)
-- [sound (1), player side](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#sound-1-player-side)
-- [fx (1), player side](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#fx-1-player-side)
-- [physics (3), VM core](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#physics-3-vm-core)
-- [entity (11), VM core](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#entity-11-vm-core)
-- [vehicle/turret (28), VM core](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#vehicleturret-28-vm-core)
-- [math/string (4), player side](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#mathstring-4-player-side)
-- [stats/online (4), player side](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#statsonline-4-player-side)
-- [not a builtin (7), no owner (a decompile artefact or a script function from another file)](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#not-a-builtin-7-no-owner-a-decompile-artefact-or-a-script-function-from-another-file)
-- [Sources and credits](https://github.com/AryaBlue/CoD-RE/blob/main/games/t6-bo2/notes/script/#sources-and-credits)
+- [actor/AI (42), AI side](#actorai-42-ai-side)
+- [player (12), player side](#player-12-player-side)
+- [weapon (4), player side](#weapon-4-player-side)
+- [sound (1), player side](#sound-1-player-side)
+- [fx (1), player side](#fx-1-player-side)
+- [physics (3), VM core](#physics-3-vm-core)
+- [entity (11), VM core](#entity-11-vm-core)
+- [vehicle/turret (28), VM core](#vehicleturret-28-vm-core)
+- [math/string (4), player side](#mathstring-4-player-side)
+- [stats/online (4), player side](#statsonline-4-player-side)
+- [not a builtin (7), no owner (a decompile artefact or a script function from another file)](#not-a-builtin-7-no-owner-a-decompile-artefact-or-a-script-function-from-another-file)
+- [Sources and credits](#sources-and-credits)
 <!-- /toc -->
 
 Made by `tools/script_pass/vm_gaps.py`. It reads gsc-tool's decompile of each map's exported scripts (local only, never
