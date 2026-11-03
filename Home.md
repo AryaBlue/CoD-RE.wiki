@@ -78,6 +78,7 @@ own install. `<game install>`, `<export root>` and `<scratch>` stand for your ow
 | Rendering | [BO2 techniques](BO2-techniques) | T6 (BO2) techniques, vertex formats and shader arguments |
 | Rendering | [BO2 weapon camo](BO2-weapon-camo) | T6 weapon camo (pack-a-punch): what the swapped material draws |
 | Scripting | [BO2 actor cmds](BO2-actor-cmds) | BO2 actor, entity and zombie built-ins: what the handlers do |
+| Scripting | [BO2 builtin coverage](BO2-builtin-coverage) | BO2 server built-ins the stock zombies maps call, by call site count |
 | Scripting | [BO2 builtin tables](BO2-builtin-tables) | BO2 script built-in tables (360 CoDMP) |
 | Scripting | [BO2 gsc vm semantics](BO2-gsc-vm-semantics) | T6 GSC bytecode and VM semantics |
 | Scripting | [BO2 vm builtin gaps](BO2-vm-builtin-gaps) | Script VM gaps: builtins the T6 zm scripts call that the VM doesn't register |
@@ -112,6 +113,12 @@ own install. `<game install>`, `<export root>` and `<scratch>` stand for your ow
 | --- | --- | --- |
 | General | [MW2 iwi v8](MW2-iwi-v8) | IW4 (MW2) IWI version 8 images |
 | General | [MW2 x64 and world](MW2-x64-and-world) | IW4 (MW2): the 2026 64-bit Steam update, loading zones, clipmap brushes |
+
+## Advanced Warfare (S1)
+
+| Topic | Page | Title |
+| --- | --- | --- |
+| Assets and formats | [AW zones](AW-zones) | Advanced Warfare (S1, PC x64) fastfile and asset layouts |
 
 ## Cross-game
 

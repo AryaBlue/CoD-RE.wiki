@@ -56,6 +56,7 @@
 - [BO2 techniques](BO2-techniques)
 - [BO2 weapon camo](BO2-weapon-camo)
 - [BO2 actor cmds](BO2-actor-cmds)
+- [BO2 builtin coverage](BO2-builtin-coverage)
 - [BO2 builtin tables](BO2-builtin-tables)
 - [BO2 gsc vm semantics](BO2-gsc-vm-semantics)
 - [BO2 vm builtin gaps](BO2-vm-builtin-gaps)
@@ -90,6 +91,12 @@
 
 - [MW2 iwi v8](MW2-iwi-v8)
 - [MW2 x64 and world](MW2-x64-and-world)
+
+</details>
+
+<details><summary><b>Advanced Warfare (S1)</b></summary>
+
+- [AW zones](AW-zones)
 
 </details>
 
