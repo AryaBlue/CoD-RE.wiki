@@ -19,6 +19,7 @@
 
 <details><summary><b>Black Ops (T5)</b></summary>
 
+- [BO1 cut content survival](BO1-cut-content-survival)
 - [BO1 five](BO1-five)
 - [BO1 kino entities](BO1-kino-entities)
 - [BO1 bots](BO1-bots)
@@ -33,6 +34,7 @@
 - [BO2 actor team round count](BO2-actor-team-round-count)
 - [BO2 anims falls wallbuys](BO2-anims-falls-wallbuys)
 - [BO2 box model misses](BO2-box-model-misses)
+- [BO2 cut content survival](BO2-cut-content-survival)
 - [BO2 cut maps and hub](BO2-cut-maps-and-hub)
 - [BO2 round font](BO2-round-font)
 - [BO2 struct spawns](BO2-struct-spawns)

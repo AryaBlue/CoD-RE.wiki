@@ -41,6 +41,7 @@ own install. `<game install>`, `<export root>` and `<scratch>` stand for your ow
 
 | Topic | Page | Title |
 | --- | --- | --- |
+| Zombies | [BO1 cut content survival](BO1-cut-content-survival) | BO1 cut content - how much of each cut mode and feature still ships (survival %) |
 | Zombies | [BO1 five](BO1-five) | BO1 "Five" (zombie_pentagon): elevators, thief, DEFCON pack-a-punch |
 | Zombies | [BO1 kino entities](BO1-kino-entities) | Zombies: Kino der Toten (`zombie_theater`) entity checklist |
 | Multiplayer | [BO1 bots](BO1-bots) | BO1 Combat Training bots: how the brain works |
@@ -55,6 +56,7 @@ own install. `<game install>`, `<export root>` and `<scratch>` stand for your ow
 | Zombies | [BO2 actor team round count](BO2-actor-team-round-count) | T6 actor teams and the zombie round count: why Origins' giant robots don't hold the round |
 | Zombies | [BO2 anims falls wallbuys](BO2-anims-falls-wallbuys) | T6 zombies: zombie anim clips, fall damage, wall-buy models |
 | Zombies | [BO2 box model misses](BO2-box-model-misses) | Mystery box models left out of conversion |
+| Zombies | [BO2 cut content survival](BO2-cut-content-survival) | BO2 cut content - how much of each cut mode, map and feature still ships (survival %) |
 | Zombies | [BO2 cut maps and hub](BO2-cut-maps-and-hub) | Cut zombies content left in retail BO2 - BO1 maps, the hub test map and unused gametypes |
 | Zombies | [BO2 round font](BO2-round-font) | BO2 zombies round number font |
 | Zombies | [BO2 struct spawns](BO2-struct-spawns) | Zombies T6: perk machines, Pack-a-Punch and power from structs |
