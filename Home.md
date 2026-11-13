@@ -62,6 +62,7 @@ own install. `<game install>`, `<export root>` and `<scratch>` stand for your ow
 | Multiplayer | [BO2 bot goals](BO2-bot-goals) | T6 MP bots: where they go and how a team spreads |
 | Multiplayer | [BO2 cut hacker mode](BO2-cut-hacker-mode) | Cut multiplayer gametypes left in retail BO2 - Hacker mode and the unused settings files |
 | Multiplayer | [BO2 spread kick](BO2-spread-kick) | T6 MP weapon spread, view kick and gun kick (t6mp.exe) |
+| Campaign | [BO2 cut strike force carrier](BO2-cut-strike-force-carrier) | Cut campaign content left in retail BO2 - Strike Force Carrier, a sixth Strike Force mission |
 | Engine | [BO2 cbuf](BO2-cbuf) | T6 Zombies (Plutonium t6zm.exe) - Cbuf_AddText |
 | Engine | [BO2 fx layout](BO2-fx-layout) | FX: T6 (BO2) PC layout against T5 |
 | Engine | [BO2 grenade splash](BO2-grenade-splash) | BO2 grenade splash, explosion and bounce; actor repath rules |
