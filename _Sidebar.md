@@ -38,6 +38,7 @@
 - [BO2 struct spawns](BO2-struct-spawns)
 - [BO2 zbarrier](BO2-zbarrier)
 - [BO2 bot goals](BO2-bot-goals)
+- [BO2 cut hacker mode](BO2-cut-hacker-mode)
 - [BO2 spread kick](BO2-spread-kick)
 - [BO2 cbuf](BO2-cbuf)
 - [BO2 fx layout](BO2-fx-layout)
