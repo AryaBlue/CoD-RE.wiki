@@ -33,6 +33,7 @@
 - [BO2 actor team round count](BO2-actor-team-round-count)
 - [BO2 anims falls wallbuys](BO2-anims-falls-wallbuys)
 - [BO2 box model misses](BO2-box-model-misses)
+- [BO2 cut maps and hub](BO2-cut-maps-and-hub)
 - [BO2 round font](BO2-round-font)
 - [BO2 struct spawns](BO2-struct-spawns)
 - [BO2 zbarrier](BO2-zbarrier)
