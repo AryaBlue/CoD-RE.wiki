@@ -1,6 +1,6 @@
 # cod2map64.exe plane caps
 
-_Mirror of [`games/t8-bo4/notes/cod2map_caps.md`](https://github.com/AryaBlue/CoD-RE/blob/main/games/t8-bo4/notes/cod2map_caps.md) in the CoD-RE repo. Edit it there, not here._
+_Mirror of [`games/t8-bo4/notes/world/cod2map_caps.md`](https://github.com/AryaBlue/CoD-RE/blob/main/games/t8-bo4/notes/world/cod2map_caps.md) in the CoD-RE repo. Edit it there, not here._
 
 
 Our own RE of the BO3 modtools map compiler `bin/cod2map64.exe`

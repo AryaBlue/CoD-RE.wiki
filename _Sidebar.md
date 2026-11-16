@@ -79,16 +79,26 @@
 
 <details><summary><b>Black Ops 4 (T8)</b></summary>
 
+- [BO4 recon](BO4-recon)
+- [BO4 porting method](BO4-porting-method)
+- [BO4 baked lighting](BO4-baked-lighting)
+- [BO4 bloom](BO4-bloom)
+- [BO4 emissive](BO4-emissive)
+- [BO4 emissive classes](BO4-emissive-classes)
+- [BO4 emissive exposure](BO4-emissive-exposure)
+- [BO4 lighting spec](BO4-lighting-spec)
+- [BO4 primary lights](BO4-primary-lights)
+- [BO4 sky](BO4-sky)
+- [BO4 volumetric fog](BO4-volumetric-fog)
+- [BO4 fastfile xmodels](BO4-fastfile-xmodels)
+- [BO4 namehash](BO4-namehash)
 - [BO4 bo3 collision gfx template](BO4-bo3-collision-gfx-template)
 - [BO4 cod2map caps](BO4-cod2map-caps)
 - [BO4 collision decimation](BO4-collision-decimation)
 - [BO4 emitter spec](BO4-emitter-spec)
 - [BO4 havok scope](BO4-havok-scope)
-- [BO4 namehash](BO4-namehash)
-- [BO4 recon](BO4-recon)
 - [BO4 stage3 modlog](BO4-stage3-modlog)
 - [BO4 struct refs](BO4-struct-refs)
-- [BO4 porting method](BO4-porting-method)
 
 </details>
 

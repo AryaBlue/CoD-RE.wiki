@@ -101,16 +101,26 @@ own install. `<game install>`, `<export root>` and `<scratch>` stand for your ow
 
 | Topic | Page | Title |
 | --- | --- | --- |
-| General | [BO4 bo3 collision gfx template](BO4-bo3-collision-gfx-template) | BO3 (T7) collision and GfxWorld layouts: the template for BO4 hand-RE |
-| General | [BO4 cod2map caps](BO4-cod2map-caps) | cod2map64.exe plane caps |
-| General | [BO4 collision decimation](BO4-collision-decimation) | Collision decimation: passes, measured results, caveats |
-| General | [BO4 emitter spec](BO4-emitter-spec) | BO4 extractor to BO3 shell: emitter spec |
-| General | [BO4 havok scope](BO4-havok-scope) | Blood of the Dead Havok to BO3 clip: feasibility |
-| General | [BO4 namehash](BO4-namehash) | BO4 (T8) XModel asset-name hash: spec, reference implementation, test vectors |
 | General | [BO4 recon](BO4-recon) | BO4 (T8) recon: offline, read-only |
-| General | [BO4 stage3 modlog](BO4-stage3-modlog) | Stage 3 GfxWorld and placements: work log |
-| General | [BO4 struct refs](BO4-struct-refs) | BO4 / T8 (zm_escape) Structure References |
 | General | [BO4 porting method](BO4-porting-method) | Porting a Black Ops 4 map to Black Ops 3: the method |
+| Rendering | [BO4 baked lighting](BO4-baked-lighting) | BO4 (T8) baked lighting: lighting asset, GI volumes, lighting states |
+| Rendering | [BO4 bloom](BO4-bloom) | BO4 (T8) bloom chain, read from shader bytecode |
+| Rendering | [BO4 emissive](BO4-emissive) | BO4 (T8) emissive materials: the standard lit class, read from the shader bytecode |
+| Rendering | [BO4 emissive classes](BO4-emissive-classes) | BO4 emissive materials, part 2: the non-standard classes |
+| Rendering | [BO4 emissive exposure](BO4-emissive-exposure) | BO4 emissive, part 3: cb2[110].x is 1 / exposure |
+| Rendering | [BO4 lighting spec](BO4-lighting-spec) | BO4 (T8) lighting, fog and tone map: read from the shader bytecode |
+| Rendering | [BO4 primary lights](BO4-primary-lights) | BO4 (T8) primary lights, light exploders and lighting states (zm_escape) |
+| Rendering | [BO4 sky](BO4-sky) | BO4 (T8) sky: how zm_escape's night sky is drawn |
+| Rendering | [BO4 volumetric fog](BO4-volumetric-fog) | BO4 (T8) volumetric lights and fog volumes: how much lit haze each light makes |
+| Assets and formats | [BO4 fastfile xmodels](BO4-fastfile-xmodels) | BO4 (T8) fastfile framing, XModels, meshes and placements (zm_escape, offline) |
+| Assets and formats | [BO4 namehash](BO4-namehash) | BO4 (T8) XModel asset-name hash: spec, reference implementation, test vectors |
+| World and collision | [BO4 bo3 collision gfx template](BO4-bo3-collision-gfx-template) | BO3 (T7) collision and GfxWorld layouts: the template for BO4 hand-RE |
+| World and collision | [BO4 cod2map caps](BO4-cod2map-caps) | cod2map64.exe plane caps |
+| World and collision | [BO4 collision decimation](BO4-collision-decimation) | Collision decimation: passes, measured results, caveats |
+| World and collision | [BO4 emitter spec](BO4-emitter-spec) | BO4 extractor to BO3 shell: emitter spec |
+| World and collision | [BO4 havok scope](BO4-havok-scope) | Blood of the Dead Havok to BO3 clip: feasibility |
+| World and collision | [BO4 stage3 modlog](BO4-stage3-modlog) | Stage 3 GfxWorld and placements: work log |
+| World and collision | [BO4 struct refs](BO4-struct-refs) | BO4 / T8 (zm_escape) Structure References |
 
 ## Modern Warfare 2 (IW4)
 

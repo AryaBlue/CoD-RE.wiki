@@ -1,6 +1,6 @@
 # Blood of the Dead Havok to BO3 clip: feasibility
 
-_Mirror of [`games/t8-bo4/notes/havok_scope.md`](https://github.com/AryaBlue/CoD-RE/blob/main/games/t8-bo4/notes/havok_scope.md) in the CoD-RE repo. Edit it there, not here._
+_Mirror of [`games/t8-bo4/notes/world/havok_scope.md`](https://github.com/AryaBlue/CoD-RE/blob/main/games/t8-bo4/notes/world/havok_scope.md) in the CoD-RE repo. Edit it there, not here._
 
 
 ## What is actually in the zone

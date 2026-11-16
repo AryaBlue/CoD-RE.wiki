@@ -1,6 +1,6 @@
 # Collision decimation: passes, measured results, caveats
 
-_Mirror of [`games/t8-bo4/notes/collision_decimation.md`](https://github.com/AryaBlue/CoD-RE/blob/main/games/t8-bo4/notes/collision_decimation.md) in the CoD-RE repo. Edit it there, not here._
+_Mirror of [`games/t8-bo4/notes/world/collision_decimation.md`](https://github.com/AryaBlue/CoD-RE/blob/main/games/t8-bo4/notes/world/collision_decimation.md) in the CoD-RE repo. Edit it there, not here._
 
 
 Offline engine that lowers the unique collision-plane count of a ported BO4 clip.json so BO3 `cod2map64.exe`
